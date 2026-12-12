@@ -1,4 +1,6 @@
-# wacrm — open-source WhatsApp CRM
+# Waba Link — WhatsApp Business CRM
+
+Waba Link is based on the open-source [wacrm](https://github.com/ArnasDon/wacrm) project by Arnas Donauskas. The original MIT license and copyright notice are retained in [LICENSE](./LICENSE). The upstream documentation below describes the inherited application; production deployment and integrations require separate validation.
 
 > Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox,
 > contacts, sales pipelines, broadcasts, and no-code automations on the
